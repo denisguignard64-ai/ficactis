@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Création de FIC</title>
+    <style>
+        body {
+            background-color: white;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h1 {
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            font-size: 20px;
+            text-decoration: underline;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        .form-section {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+        .form-left, .form-right {
+            width: 48%;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        input[type="text"], select, textarea {
+            width: 100%;
+            padding: 5px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+        .checkbox-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 5px;
+        }
+        .bottom-section {
+            margin-top: 30px;
+        }
+        .attachment-box {
+            background-color: #e0e0e0;
+            padding: 10px;
+            margin-top: 5px;
+        }
+        .buttons {
+            margin-top: 10px;
+        }
+        .buttons button {
+            margin-right: 10px;
+            padding: 8px 16px;
+        }
+        .side-panel {
+            position: absolute;
+            right: 20px;
+            top: 100px;
+            width: 250px;
+            background-color: #d2b48c;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+        .side-panel label {
+            margin-top: 10px;
+        }
+        .side-panel button {
+            margin-top: 10px;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Création de FIC</h1>
+
+<h2>Véhicule</h2>
+<div class="form-section">
+    <div class="form-left">
+        <label>Véhicule</label>
+        <select>
+            <option>Zoé</option>
+            <option>Talisman</option>
+            <option>Clio V</option>
+            <option>Kadjar</option>
+            <option>Scenic IV</option>
+        </select>
+
+        <label>BIN</label>
+        <input type="text">
+
+        <label>Immatriculation</label>
+        <input type="text">
+
+        <label>Kilométrage *</label>
+        <input type="text">
+    </div>
+    <div class="form-right">
+        <label>Véhicule immobilisé *</label>
+        <div class="checkbox-group">
+            <label><input type="checkbox"> Oui</label>
+            <label><input type="checkbox"> Non</label>
+        </div>
+        
+        <label>Véhicule transformé *</label>
+        <div class="checkbox-group">
+            <label><input type="checkbox"> Oui</label>
+            <label><input type="checkbox"> Non</label>
+        </div>
+
+        <label>Accessoires sur véhicule *</label>
+        <div class="checkbox-group">
+            <label><input type="checkbox"> Oui</label>
+            <label><input type="checkbox"> Non</label>
+        </div>
+    </div>
+</div>
+
+<h2>DESCRIPTION</h2>
+<div class="form-section">
+    <div class="form-left">
+        <label>OR *</label>
+        <input type="text">
+    </div>
+    <div class="form-right">
+        <label>Date OR *</label>
+        <input type="text">
+    </div>
+</div>
+<div class="form-section">
+    <div class="form-left">
+        <label>Code symptôme *</label>
+        <input type="text">
+    </div>
+    <div class="form-right">
+        <label>Libellé symptôme *</label>
+        <input type="text">
+    </div>
+</div>
+
+<div class="form-left">
+    <label>Arborescence *</label>
+    <select>
+        <option>Sélectionner une fonction</option>
+    </select>
+
+    <label>Diagnostic files</label>
+    <select>
+        <option>mardi 3 septembre 2025 - 15h00</option>
+    </select>
+
+    <label>Plainte client *</label>
+    <textarea rows="3"></textarea>
+
+    <label>Plainte client reproduite</label>
+    <div class="checkbox-group">
+        <label><input type="checkbox"> Oui</label>
+        <label><input type="checkbox"> Non</label>
+    </div>
+
+    <label>Fréquence du problème *</label>
+    <div class="checkbox-group">
+        <label><input type="checkbox"> Permanent</label>
+        <label><input type="checkbox"> Intermittent</label>
+        <label><input type="checkbox"> A chaud</label>
+        <label><input type="checkbox"> A froid</label>
+        <label><input type="checkbox"> A l'arrêt</label>
+        <label><input type="checkbox"> En roulant</label>
+    </div>
+
+    <label>Fréquence du problème</label>
+    <textarea rows="9"></textarea>
+
+    <label>Diagnostic *</label>
+    <textarea rows="15"></textarea>
+</div>
+
+<div class="bottom-section">
+    <label>Pièce jointe</label>
+    <div class="attachment-box">Merci d'enregistrer la FIC pour pouvoir ajouter des pièces jointes</div>
+    <div class="buttons">
+        <button>Annuler</button>
+        <button>Enregistrer</button>
+    </div>
+</div>
+
+<div class="side-panel">
+    <label>Type de FIC</label>
+    <select>
+        <option>FIC assistance</option>
+        <option>FIC alerte</option>
+        <option>FIC agrément</option>
+        <option>FIC BRW</option>
+        <option>FIC ZE Battery</option>
+        <option>FIC customize</option>
+    </select>
+
+    <label>Numéro de FIC</label>
+    <input type="text">
+
+    <label>Statut</label>
+    <input type="text">
+
+    <label>Téléphone</label>
+    <input type="text">
+
+    <label>Créateur</label>
+    <input type="text">
+
+    <div class="buttons">
+        <button>Supprimer</button>
+        <button>Envoyer</button>
+    </div>
+</div>
+
+</body>
+</html>
